@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JSFiddle Ls75zye4</title>
+  <title>JSFiddle zm2ynq0L</title>
 
   <style>
     
@@ -158,6 +158,44 @@ h2 {
   font-weight: bold;
 }
 
+/* SCRATCH PAPER */
+
+.scratch-paper {
+  background: #fffdf0;
+  border: 2px dashed #e4c86a;
+  border-radius: 18px;
+  padding: 15px;
+  margin: 15px 0 25px;
+}
+
+.scratch-paper h3 {
+  color: #a77b27;
+}
+
+.scratch-paper textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  border: 2px solid #eadb9c;
+  border-radius: 12px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  background-color: #fffef7;
+  color: #65466f;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 29px,
+    #e9dfbd 30px
+  );
+  line-height: 30px;
+}
+
+.scratch-paper button {
+  margin-top: 10px;
+  background: #f6e5a9;
+}
+
 .answers {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -213,6 +251,292 @@ footer {
   color: #a66cba;
 }
 
+/* CHRISTMAS INVITATION */
+
+.christmas-invite {
+  background: linear-gradient(135deg, #e0ffe9, #ffe0e8);
+  border: 3px dashed #c1121f;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 25px 0;
+}
+
+.christmas-invite h2 {
+  color: #c1121f;
+}
+
+.christmas-invite button {
+  background: #176b3a;
+  color: white;
+  padding: 16px 24px;
+  font-size: 18px;
+}
+
+#christmasCountdown {
+  color: #c1121f;
+  font-size: 23px;
+  font-weight: bold;
+  min-height: 25px;
+}
+
+/* CHRISTMAS GAME THEME */
+
+body.christmas {
+  background: linear-gradient(135deg, #b00020, #176b3a);
+  color: #285b39;
+}
+
+body.christmas .app {
+  background: transparent;
+}
+
+body.christmas header {
+  background: #c1121f;
+  color: white;
+}
+
+body.christmas .logo {
+  color: white;
+}
+
+body.christmas nav {
+  background: #145a32;
+  padding: 12px;
+  border-radius: 20px;
+}
+
+body.christmas nav button {
+  background: #176b3a;
+  color: white;
+  box-shadow: 0 4px 0 #0b3d25;
+}
+
+body.christmas main {
+  background: #f0fff0;
+}
+
+body.christmas h1,
+body.christmas h2 {
+  color: #c1121f;
+}
+
+body.christmas h3 {
+  color: #176b3a;
+}
+
+body.christmas .welcome {
+  background: linear-gradient(135deg, #d7f5dc, #ffe0e0);
+}
+
+body.christmas .grades button {
+  background: #176b3a;
+  color: white;
+  border: 2px solid #c1121f;
+}
+
+body.christmas .question-card,
+body.christmas .info-card {
+  background: #e3f8e8;
+  border: 3px solid #c1121f;
+}
+
+body.christmas .question {
+  color: #176b3a;
+}
+
+body.christmas .answers button {
+  background: #176b3a;
+  color: white;
+}
+
+body.christmas #nextBtn {
+  background: #c1121f;
+  color: white;
+}
+
+body.christmas .shop-item {
+  background: #e3f8e8;
+  border: 2px solid #176b3a;
+}
+
+body.christmas .shop-item button {
+  background: #c1121f;
+  color: white;
+}
+
+body.christmas .scratch-paper {
+  background: #fffdf0;
+  border: 2px dashed #c1121f;
+}
+
+body.christmas footer {
+  color: white;
+}
+
+/* CHRISTMAS HORSE */
+
+.horse-card {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px;
+  background: linear-gradient(135deg, #e0ffe9, #ffe0e8);
+  border: 3px solid #176b3a;
+  border-radius: 25px;
+}
+
+.horse-picture {
+  font-size: 110px;
+  animation: horseBounce 2s infinite ease-in-out;
+}
+
+@keyframes horseBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.horse-stat {
+  margin: 18px 0;
+  text-align: left;
+}
+
+.stat-bar {
+  background: #ddd;
+  border-radius: 20px;
+  height: 18px;
+  overflow: hidden;
+  margin: 7px 0;
+}
+
+.stat-fill {
+  width: 70%;
+  height: 100%;
+  background: #239b56;
+  border-radius: 20px;
+  transition: width .4s;
+}
+
+.horse-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.horse-actions button {
+  background: #176b3a;
+  color: white;
+}
+
+#horseMessage {
+  font-size: 19px;
+  color: #176b3a;
+  margin-top: 25px;
+}
+
+/* PRESENT ANIMATION */
+
+#giftTransition {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #b00020;
+  z-index: 99999;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+#giftTransition.active {
+  display: flex;
+  animation: redFlash .5s ease;
+}
+
+.gift-ribbon {
+  position: absolute;
+  background: #176b3a;
+  box-shadow: 0 0 20px #ffffff66;
+}
+
+.gift-ribbon.vertical {
+  width: 18%;
+  height: 100%;
+  left: 41%;
+  transform: scaleY(0);
+  animation: wrapVertical 1.2s .3s forwards;
+}
+
+.gift-ribbon.horizontal {
+  width: 100%;
+  height: 18%;
+  top: 41%;
+  transform: scaleX(0);
+  animation: wrapHorizontal 1.2s .3s forwards;
+}
+
+.gift-bow {
+  position: absolute;
+  font-size: 100px;
+  opacity: 0;
+  animation: bowAppear .7s 1.5s forwards;
+}
+
+.gift-message {
+  position: absolute;
+  bottom: 15%;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  animation: messageAppear .7s 1.7s forwards;
+}
+
+@keyframes redFlash {
+  from { background: white; }
+  to { background: #b00020; }
+}
+
+@keyframes wrapVertical {
+  to { transform: scaleY(1); }
+}
+
+@keyframes wrapHorizontal {
+  to { transform: scaleX(1); }
+}
+
+@keyframes bowAppear {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes messageAppear {
+  to { opacity: 1; }
+}
+
+#giftTransition.opening {
+  animation: unwrap 1.3s ease-in forwards;
+}
+
+@keyframes unwrap {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.8) rotate(8deg);
+    opacity: 0;
+  }
+}
+
+/* MOBILE */
+
 @media(max-width: 500px) {
   .app { padding: 10px; }
   .logo { font-size: 19px; }
@@ -221,6 +545,8 @@ footer {
   .shop-grid { grid-template-columns: 1fr; }
   nav button { font-size: 13px; padding: 10px; }
   .question { font-size: 40px; }
+  .horse-picture { font-size: 85px; }
+  .gift-message { font-size: 20px; }
 }
 
   </style>
@@ -240,6 +566,7 @@ footer {
     <button onclick="showPage('shop')">🛍️ Star Shop</button>
     <button onclick="showPage('parents')">👨‍👩‍👧 Parents</button>
     <button onclick="showPage('about')">💗 About</button>
+    <button id="horseNav" onclick="showPage('horse')" style="display:none">🐴 Christmas Horse</button>
   </nav>
 
   <main>
@@ -248,6 +575,17 @@ footer {
         <h1>Welcome to Mathy Stars! 🌟</h1>
         <p>Learn math, have fun and collect stars! 🦄</p>
         <div class="big-emoji">🧸 ✏️ 🌈 🦋</div>
+      </div>
+
+      <div class="christmas-invite">
+        <h2>🎄 Wanna get Christmas mode? 🎅</h2>
+        <p>Unlock a magical Christmas surprise! 🎁</p>
+
+        <button id="christmasButton" onclick="toggleChristmas()">
+          🎁 Turn on Christmas mode!
+        </button>
+
+        <p id="christmasCountdown"></p>
       </div>
 
       <h2>🎒 Choose your grade!</h2>
@@ -267,11 +605,25 @@ footer {
       <button class="back" onclick="showPage('home')">⬅️ Home</button>
       <h1 id="gradeTitle">Math Time! 🧮</h1>
       <p>Answer correctly to earn ⭐ stars!</p>
+
       <div class="question-card">
         <div class="question" id="question">2 + 2 = ?</div>
+
+        <!-- SCRATCH PAPER -->
+        <div class="scratch-paper">
+          <h3>✏️ Scratch Paper</h3>
+          <p>Work out your maths here!</p>
+          <textarea id="scratchPaper"
+            placeholder="Write your calculations here..."
+            rows="5"></textarea>
+          <button onclick="clearScratchPaper()">🧽 Erase</button>
+        </div>
+
         <div class="answers" id="answers"></div>
         <p id="feedback">You can do it! 💖</p>
-        <button id="nextBtn" onclick="nextQuestion()" style="display:none">Next question ➡️</button>
+        <button id="nextBtn" onclick="nextQuestion()" style="display:none">
+          Next question ➡️
+        </button>
       </div>
     </section>
 
@@ -316,9 +668,61 @@ footer {
         <h2>Have fun learning! 💕</h2>
       </div>
     </section>
+
+    <!-- CHRISTMAS HORSE -->
+    <section id="horse" class="page">
+      <button class="back" onclick="showPage('home')">⬅️ Home</button>
+
+      <h1>🐴 Your Christmas Horse! 🎄</h1>
+      <div class="horse-card">
+        <div class="horse-picture">🐴</div>
+        <h2 id="horseName">Snowflake ❄️</h2>
+        <p>Your special Christmas horse needs your love!</p>
+
+        <div class="horse-stat">
+          <span>❤️ Happiness</span>
+          <div class="stat-bar">
+            <div id="happinessBar" class="stat-fill"></div>
+          </div>
+          <b id="happinessText">70%</b>
+        </div>
+
+        <div class="horse-stat">
+          <span>🥕 Fullness</span>
+          <div class="stat-bar">
+            <div id="fullnessBar" class="stat-fill"></div>
+          </div>
+          <b id="fullnessText">70%</b>
+        </div>
+
+        <div class="horse-stat">
+          <span>💧 Thirst</span>
+          <div class="stat-bar">
+            <div id="thirstBar" class="stat-fill"></div>
+          </div>
+          <b id="thirstText">70%</b>
+        </div>
+
+        <div class="horse-actions">
+          <button onclick="feedHorse()">🥕 Feed carrots</button>
+          <button onclick="waterHorse()">💧 Give water</button>
+          <button onclick="brushHorse()">🪮 Brush horse</button>
+        </div>
+
+        <p id="horseMessage">Snowflake is happy to meet you! 💚</p>
+      </div>
+    </section>
   </main>
 
   <footer>Made with 💖 for little math stars! ⭐</footer>
+</div>
+
+<!-- PRESENT WRAPPING ANIMATION -->
+<div id="giftTransition">
+  <div class="gift-ribbon vertical"></div>
+  <div class="gift-ribbon horizontal"></div>
+  <div class="gift-bow">🎀</div>
+  <div class="gift-message">🎁 A CHRISTMAS SURPRISE! 🎄</div>
 </div>
 
 
@@ -331,6 +735,14 @@ let total = 0;
 let purchases = 0;
 let answer = 0;
 let answered = false;
+
+let christmasOn = false;
+let countdownInterval = null;
+let countdownRemaining = 30;
+
+let horseHappiness = 70;
+let horseFullness = 70;
+let horseThirst = 70;
 
 const gradeNames = [
   "Kindergarten 🌱",
@@ -354,23 +766,31 @@ const rewards = [
   { emoji: "🐉", name: "Baby Dragon", price: 75 }
 ];
 
+// PAGE NAVIGATION
+
 function showPage(page) {
-  document.querySelectorAll('.page').forEach(p => {
-    p.classList.remove('active');
+  if (page === "horse" && !christmasOn) return;
+
+  document.querySelectorAll(".page").forEach(p => {
+    p.classList.remove("active");
   });
 
-  document.getElementById(page).classList.add('active');
+  document.getElementById(page).classList.add("active");
 
-  if (page === 'shop') renderShop();
-  if (page === 'parents') updateStats();
+  if (page === "shop") renderShop();
+  if (page === "parents") updateStats();
+  if (page === "horse") updateHorse();
 }
+
+// MATH GAME
 
 function startGame(selectedGrade) {
   grade = selectedGrade;
-  document.getElementById('gradeTitle').textContent =
+
+  document.getElementById("gradeTitle").textContent =
     gradeNames[grade] + " Math Time! 🧮";
 
-  showPage('game');
+  showPage("game");
   nextQuestion();
 }
 
@@ -381,32 +801,32 @@ function randomInt(max) {
 function nextQuestion() {
   answered = false;
 
-  document.getElementById('feedback').textContent =
+  document.getElementById("feedback").textContent =
     "You've got this! 💖";
 
-  document.getElementById('nextBtn').style.display = 'none';
+  document.getElementById("nextBtn").style.display = "none";
+
+  document.getElementById("scratchPaper").value = "";
 
   let a = randomInt(grade < 2 ? 10 : grade < 5 ? 30 : 100);
   let b = randomInt(grade < 2 ? 10 : grade < 5 ? 20 : 50);
 
   let operation;
 
-  if (grade === 0) {
-    operation = Math.random() < 0.5 ? '+' : '-';
-  } else if (grade <= 2) {
-    operation = Math.random() < 0.5 ? '+' : '-';
+  if (grade <= 2) {
+    operation = Math.random() < 0.5 ? "+" : "-";
   } else if (grade <= 4) {
-    operation = ['+', '-', '×'][randomInt(2)];
+    operation = ["+", "-", "×"][randomInt(2)];
   } else {
-    operation = ['+', '-', '×', '÷'][randomInt(3)];
+    operation = ["+", "-", "×", "÷"][randomInt(3)];
   }
 
-  if (operation === '-') {
+  if (operation === "-") {
     if (b > a) [a, b] = [b, a];
     answer = a - b;
-  } else if (operation === '+') {
+  } else if (operation === "+") {
     answer = a + b;
-  } else if (operation === '×') {
+  } else if (operation === "×") {
     answer = a * b;
   } else {
     a = randomInt(10) + 1;
@@ -416,23 +836,26 @@ function nextQuestion() {
     answer = a / b;
   }
 
-  document.getElementById('question').textContent =
+  document.getElementById("question").textContent =
     `${a} ${operation} ${b} = ?`;
 
   let choices = new Set([answer]);
 
   while (choices.size < 4) {
     let wrong = answer + randomInt(10) - 5;
-    if (wrong >= 0 && wrong !== answer) choices.add(wrong);
+
+    if (wrong >= 0 && wrong !== answer) {
+      choices.add(wrong);
+    }
   }
 
   let shuffled = [...choices].sort(() => Math.random() - 0.5);
-  let container = document.getElementById('answers');
 
-  container.innerHTML = '';
+  let container = document.getElementById("answers");
+  container.innerHTML = "";
 
   shuffled.forEach(num => {
-    let btn = document.createElement('button');
+    let btn = document.createElement("button");
     btn.textContent = num;
     btn.onclick = () => checkAnswer(num);
     container.appendChild(btn);
@@ -441,42 +864,55 @@ function nextQuestion() {
 
 function checkAnswer(choice) {
   if (answered) return;
+
   answered = true;
   total++;
 
   if (choice === answer) {
     correct++;
     stars += 5;
-    document.getElementById('feedback').textContent =
+
+    document.getElementById("feedback").textContent =
       "🎉 AMAZING!! +5 STARS ⭐💖";
   } else {
-    document.getElementById('feedback').textContent =
+    document.getElementById("feedback").textContent =
       "Almost! 💕 Keep practicing! The answer was " + answer;
   }
 
   updateStats();
 
-  document.getElementById('nextBtn').style.display = 'inline-block';
+  document.getElementById("nextBtn").style.display =
+    "inline-block";
 }
 
-function updateStats() {
-  document.getElementById('stars').textContent = stars;
-  document.getElementById('shopStars').textContent = stars;
-  document.getElementById('totalQuestions').textContent = total;
-  document.getElementById('correctAnswers').textContent = correct;
-  document.getElementById('parentStars').textContent = stars;
-  document.getElementById('purchases').textContent = purchases;
+// SCRATCH PAPER
+
+function clearScratchPaper() {
+  document.getElementById("scratchPaper").value = "";
 }
+
+// STATS
+
+function updateStats() {
+  document.getElementById("stars").textContent = stars;
+  document.getElementById("shopStars").textContent = stars;
+  document.getElementById("totalQuestions").textContent = total;
+  document.getElementById("correctAnswers").textContent = correct;
+  document.getElementById("parentStars").textContent = stars;
+  document.getElementById("purchases").textContent = purchases;
+}
+
+// STAR SHOP
 
 function renderShop() {
   updateStats();
 
-  const container = document.getElementById('shopItems');
-  container.innerHTML = '';
+  const container = document.getElementById("shopItems");
+  container.innerHTML = "";
 
   rewards.forEach((reward, index) => {
-    const item = document.createElement('div');
-    item.className = 'shop-item';
+    const item = document.createElement("div");
+    item.className = "shop-item";
 
     item.innerHTML = `
       <div class="emoji">${reward.emoji}</div>
@@ -485,7 +921,9 @@ function renderShop() {
       <button>Buy 🎁</button>
     `;
 
-    item.querySelector('button').onclick = () => buyReward(index);
+    item.querySelector("button").onclick =
+      () => buyReward(index);
+
     container.appendChild(item);
   });
 }
@@ -497,7 +935,10 @@ function buyReward(index) {
     stars -= reward.price;
     purchases++;
 
-    alert("YAY!! 🎉 You unlocked " + reward.emoji + " " + reward.name + "!");
+    alert(
+      "YAY!! 🎉 You unlocked " +
+      reward.emoji + " " + reward.name + "!"
+    );
 
     renderShop();
   } else {
@@ -507,7 +948,196 @@ function buyReward(index) {
   updateStats();
 }
 
+// CHRISTMAS COUNTDOWN
+
+function toggleChristmas() {
+
+  // Turn Christmas mode OFF
+  if (christmasOn) {
+    turnChristmasOff();
+    return;
+  }
+
+  // Cancel countdown if pressed again
+  if (countdownInterval !== null) {
+    clearInterval(countdownInterval);
+    countdownInterval = null;
+    countdownRemaining = 30;
+
+    document.getElementById("christmasCountdown").textContent = "";
+    document.getElementById("christmasButton").textContent =
+      "🎁 Turn on Christmas mode!";
+
+    return;
+  }
+
+  startChristmasCountdown();
+}
+
+function startChristmasCountdown() {
+  countdownRemaining = 30;
+
+  const countdown = document.getElementById("christmasCountdown");
+  const button = document.getElementById("christmasButton");
+
+  button.textContent = "❌ Cancel countdown";
+
+  countdown.textContent =
+    "🎄 Christmas magic in 30 seconds! 🎄";
+
+  countdownInterval = setInterval(() => {
+
+    countdownRemaining--;
+
+    countdown.textContent =
+      "🎅 Christmas magic in " +
+      countdownRemaining +
+      " seconds! 🎁";
+
+    if (countdownRemaining <= 0) {
+
+      clearInterval(countdownInterval);
+      countdownInterval = null;
+
+      countdown.textContent = "🎁 HERE COMES THE SURPRISE!";
+
+      startGiftAnimation();
+    }
+
+  }, 1000);
+}
+
+// PRESENT WRAPPING ANIMATION
+
+function startGiftAnimation() {
+
+  const gift = document.getElementById("giftTransition");
+  const button = document.getElementById("christmasButton");
+
+  button.disabled = true;
+
+  gift.style.display = "flex";
+  gift.classList.add("active");
+
+  setTimeout(() => {
+    gift.classList.add("opening");
+  }, 2300);
+
+  setTimeout(() => {
+
+    document.body.classList.add("christmas");
+
+    christmasOn = true;
+
+    document.querySelector(".logo").textContent =
+      "🎄 Mathy Stars ⭐";
+
+    button.textContent = "❤️ Turn Christmas mode OFF";
+
+    button.disabled = false;
+
+    document.getElementById("horseNav").style.display =
+      "inline-block";
+
+    gift.classList.remove("active", "opening");
+    gift.style.display = "none";
+
+    document.getElementById("christmasCountdown").textContent =
+      "🎉 MERRY CHRISTMAS! YOUR HORSE IS UNLOCKED! 🐴";
+
+    updateHorse();
+
+  }, 3700);
+}
+
+// TURN CHRISTMAS MODE OFF
+
+function turnChristmasOff() {
+
+  christmasOn = false;
+
+  document.body.classList.remove("christmas");
+
+  document.querySelector(".logo").textContent =
+    "🌈 Mathy Stars ⭐";
+
+  document.getElementById("christmasButton").textContent =
+    "🎁 Turn on Christmas mode!";
+
+  document.getElementById("christmasCountdown").textContent = "";
+
+  document.getElementById("horseNav").style.display = "none";
+
+  if (document.getElementById("horse").classList.contains("active")) {
+    showPage("home");
+  }
+}
+
+// CHRISTMAS HORSE
+
+function updateHorse() {
+
+  document.getElementById("happinessBar").style.width =
+    horseHappiness + "%";
+
+  document.getElementById("happinessText").textContent =
+    horseHappiness + "%";
+
+  document.getElementById("fullnessBar").style.width =
+    horseFullness + "%";
+
+  document.getElementById("fullnessText").textContent =
+    horseFullness + "%";
+
+  document.getElementById("thirstBar").style.width =
+    horseThirst + "%";
+
+  document.getElementById("thirstText").textContent =
+    horseThirst + "%";
+
+  if (
+    horseHappiness >= 90 &&
+    horseFullness >= 90 &&
+    horseThirst >= 90
+  ) {
+    document.getElementById("horseMessage").textContent =
+      "🥰 Snowflake is SUPER happy! You're an amazing horse caretaker! 🎄";
+  }
+}
+
+function feedHorse() {
+  horseFullness = Math.min(100, horseFullness + 20);
+  horseHappiness = Math.min(100, horseHappiness + 5);
+
+  document.getElementById("horseMessage").textContent =
+    "🥕 YUMMY! Snowflake loves carrots!";
+
+  updateHorse();
+}
+
+function waterHorse() {
+  horseThirst = Math.min(100, horseThirst + 20);
+  horseHappiness = Math.min(100, horseHappiness + 5);
+
+  document.getElementById("horseMessage").textContent =
+    "💧 Snowflake feels refreshed!";
+
+  updateHorse();
+}
+
+function brushHorse() {
+  horseHappiness = Math.min(100, horseHappiness + 12);
+
+  document.getElementById("horseMessage").textContent =
+    "🪮 Snowflake looks SO beautiful!";
+
+  updateHorse();
+}
+
+// START GAME
+
 updateStats();
+updateHorse();
 
   </script>
 </body>
